@@ -22,6 +22,8 @@ Aktuell wird nur macOS unterstützt. Eine Windows-Version ist noch nicht enthalt
 
 ![Screenshot der xTool-USB-Saver-Oberfläche](Media/Software_Gestoppt.png)
 
+[Demo-Video ansehen (MP4)](Media/Demo.mp4)
+
 ## Installation
 
 **Python:** [Download](https://www.python.org/downloads/)
