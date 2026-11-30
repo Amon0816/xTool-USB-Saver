@@ -22,7 +22,7 @@ Aktuell wird nur macOS unterstützt. Eine Windows-Version ist noch nicht enthalt
 
 ![Screenshot der xTool-USB-Saver-Oberfläche](Media/Software_Gestoppt.png)
 
-[Demo-Video auf OneDrive ansehen](https://1drv.ms/v/c/507A5650E1EDFDC3/IQDEEfgDDh11RZUyZ3C-kFZjAYBk0jzxcDqD8aQ83UutjaU?e=TcaR6y)
+<a href="https://1drv.ms/v/c/507A5650E1EDFDC3/IQDEEfgDDh11RZUyZ3C-kFZjAYBk0jzxcDqD8aQ83UutjaU?e=TcaR6y" target="_blank" rel="noopener noreferrer">Demo-Video auf OneDrive ansehen</a>
 
 ## Installation
 
